@@ -1,7 +1,7 @@
 "use client"
 
 import { GlassCard } from "@/components/ui/GlassCard"
-import { Grid, ShoppingBag, Car, Utensils, Zap, Shield, Globe } from "lucide-react"
+import { ShoppingBag, Car, Utensils, Zap, Shield, Globe } from "lucide-react"
 import { useLanguage } from "@/lib/LanguageContext"
 import { cn } from "@/lib/utils"
 

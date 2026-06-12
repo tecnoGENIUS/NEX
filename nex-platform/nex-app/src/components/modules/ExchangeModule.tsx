@@ -1,7 +1,7 @@
 "use client"
 
 import { GlassCard } from "@/components/ui/GlassCard"
-import { Repeat, ArrowUpRight, MessageCircle, ShoppingBag, Terminal } from "lucide-react"
+import { Repeat, ArrowUpRight, ShoppingBag, Terminal } from "lucide-react"
 import { motion } from "framer-motion"
 import { useLanguage } from "@/lib/LanguageContext"
 import { cn } from "@/lib/utils"

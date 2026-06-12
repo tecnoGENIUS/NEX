@@ -1,6 +1,5 @@
 "use client"
 
-import { Language } from "@/lib/LanguageContext"
 import { Home, MessageCircle, Repeat, Grid, User } from "lucide-react"
 import { motion } from "framer-motion"
 import { cn } from "@/lib/utils"

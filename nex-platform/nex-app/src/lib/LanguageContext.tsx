@@ -10,7 +10,13 @@ interface LanguageContextType {
   t: (key: string) => string
 }
 
-const translations = {
+type TranslationKeys = {
+  [key in Language]: {
+    [key: string]: string
+  }
+}
+
+const translations: TranslationKeys = {
   en: {
     welcome: "Welcome back,",
     wallet: "Wallet",
@@ -136,7 +142,7 @@ export function LanguageProvider({ children }: { children: ReactNode }) {
   const [language, setLanguage] = useState<Language>("en")
 
   const t = (key: string) => {
-    return (translations[language] as any)[key] || key
+    return translations[language][key] || key
   }
 
   return (
